@@ -4,7 +4,7 @@
 
 本项目基于 **Olist Brazilian E-Commerce** 公开数据集（2016-09 ~ 2018-10，约 10 万订单），完成从数据提取、指标体系、归因分析到 A/B 测试与可视化看板的完整分析链路。
 
-**GitHub 仓库**: [ecommerce-analysis](https://github.com) (待上传)
+**GitHub 仓库**: [ecommerce-analysis](https://github.com/MeteorQwO/ecommerce-analysis)
 
 ---
 
